@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVS Travels</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      background-color: orange;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px 0;
+    }
+    .header img {
+      position: absolute;
+      left: 10px;
+      top: 5px;
+      height: 60px;
+    }
+    .header-title {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+
+    .nav {
+      text-align: center;
+      padding: 10px 0;
+      background: #fff;
+    }
+    .nav a {
+      margin: 0 20px;
+      font-size: 18px;
+      text-decoration: underline;
+      font-weight: bold;
+      color: purple;
+    }
+    .nav a:hover {
+      color: darkorange;
+    }
+
+
+    .content {
+      flex: 1;
+      display: flex;
+      min-height: 0;  
+    }
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f4f4f4;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-right: 2px solid #ccc;
+    }
+
+    .form-container {
+      width: 360px;
+      background: #ccc;
+      padding: 15px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .form-container h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin: 4px 0 2px;
+      font-weight: bold;
+      font-size: 13px;
+    }
+    input, textarea {
+      padding: 5px;
+      border: 1px solid #888;
+      border-radius: 3px;
+      font-size: 13px;
+    }
+    .gender-options {
+      display: flex;
+      gap: 10px;
+      margin: 4px 0 8px;
+      font-size: 13px;
+    }
+    .actions {
+      margin-top: 8px;
+    }
+    .actions input {
+      padding: 5px 12px;
+      margin-right: 8px;
+      border: 1px solid #333;
+      background: #eee;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+
+    .footer {
+      background-color: teal;
+      text-align: center;
+      color: white;
+      padding: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <a href="index.html">
+      <img src="SVS TRAVEL LOGO.png" alt="SVS Logo Small">
+    </a>
+    <div class="header-title">SVS TRAVELS</div>
+  </div>
+
+
+  <div class="nav">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Register</a>
+    <a href="#">Login</a>
+    <a href="#">About us</a>
+    <a href="#">Contact us</a>
+  </div>
+
+
+  <div class="content">
+    <div class="hero">
+      <img src="Bus.png">
+    </div>
+
+
+    <div class="form-container">
+      <h2>Registration Form</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="userid">Userid:</label>
+        <input type="text" id="userid" name="userid">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <label for="repass">Re-type password:</label>
+        <input type="password" id="repass" name="repass">
+
+        <label>Gender:</label>
+        <div class="gender-options">
+          <label><input type="radio" name="gender"> Male</label>
+          <label><input type="radio" name="gender"> Female</label>
+          <label><input type="radio" name="gender"> Others</label>
+        </div>
+
+        <label for="contact">Contact no:</label>
+        <input type="text" id="contact" name="contact">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address"></textarea>
+
+        <div class="actions">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="footer">
+    © 2022 All rights reserved. SVS Travels Powered By TicketSimply Maintained By Bitla Software
+  </div>
+</body>
+</html>

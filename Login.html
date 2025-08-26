@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVS Travels</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      background-color: orange;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 25px 0;  
+    }
+    .header img {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      height: 70px;
+      width: auto;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 34px; 
+      font-weight: bold;
+      color: black;
+    }
+
+
+    .navbar {
+      background: white;
+      text-align: center;
+      padding: 15px;
+      border-bottom: 1px solid #ccc;
+      margin-bottom: 15px;
+    }
+    .navbar a {
+      text-decoration: underline;  
+      font-weight: bold;
+      color: purple;
+      margin: 0 20px;
+      font-size: 18px;
+    }
+
+
+    .main {
+      display: flex;
+    }
+    .bus-image {
+      width: 75%;
+    }
+    .bus-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .login-box {
+      width: 25%;
+      background: pink;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+    .login-box h2 {
+      margin-top: 0;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .login-box .box {
+      border: 1px solid black;
+      padding: 10px;
+    }
+    .login-box label {
+      display: inline-block;
+      width: 70px;
+      font-weight: normal;
+    }
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 150px;
+      padding: 6px;
+      margin: 5px 0;
+    }
+    .login-box input[type="submit"] {
+      margin-top: 8px;
+      padding: 6px 12px;
+      font-weight: bold;
+    }
+
+    .footer {
+      background: teal;
+      color: black;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="SVS TRAVEL LOGO.png">
+    <h1>SVS TRAVELS</h1>
+  </div>
+
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Register</a>
+    <a href="#">Login</a>
+    <a href="#">About us</a>
+    <a href="#">Contact us</a>
+  </div>
+
+  <div class="main">
+    <div class="bus-image">
+      <img src="Bus.png">
+    </div>
+    <div class="login-box">
+      <h2>Login</h2>
+      <div class="box">
+        <form>
+          <label for="userid">Userid:</label>
+          <input type="text" id="userid"><br>
+          <label for="password">Password:</label>
+          <input type="password" id="password"><br>
+          <input type="submit" value="Login">
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="footer">
+    © 2022 All rights reserved. SVS Travels Powered By TicketSimply Maintained By Bitla Software
+  </div>
+</body>
+</html>
